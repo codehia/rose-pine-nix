@@ -1,0 +1,27 @@
+{
+  "nodes": {
+    "fish": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1791357021,
+        "narHash": "sha256-nTMaJ2sKa/EyvH5iOndS6Q0mdjFOqIiSh/gnLmdb5t8=",
+        "owner": "rose-pine",
+        "repo": "fish",
+        "rev": "b4ccaddaafc91d3c991d542830fdf2fb61128ba0",
+        "type": "github"
+      },
+      "original": {
+        "owner": "rose-pine",
+        "repo": "fish",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "fish": "fish"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
