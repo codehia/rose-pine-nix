@@ -1,5 +1,21 @@
 {
   "nodes": {
+    "delta": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1791334996,
+        "narHash": "sha256-Ou23eR4c44ChyQ8FgstE2dg2sGSUYNTQJGAAahprA6I=",
+        "owner": "rose-pine",
+        "repo": "delta",
+        "rev": "38d58cbd01d9d619e2b3d63cdb63005451c8238c",
+        "type": "github"
+      },
+      "original": {
+        "owner": "rose-pine",
+        "repo": "delta",
+        "type": "github"
+      }
+    },
     "fish": {
       "flake": false,
       "locked": {
@@ -16,9 +32,27 @@
         "type": "github"
       }
     },
+    "lazygit": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1762352814,
+        "narHash": "sha256-Vo5FDhx+Hkb6a3NAssJyNrs2cGiTZPYjhiWX/LEsxyI=",
+        "owner": "rose-pine",
+        "repo": "lazygit",
+        "rev": "acc968a6090bd190ab0c49fa36847cb931a39a52",
+        "type": "github"
+      },
+      "original": {
+        "owner": "rose-pine",
+        "repo": "lazygit",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
-        "fish": "fish"
+        "delta": "delta",
+        "fish": "fish",
+        "lazygit": "lazygit"
       }
     }
   },
