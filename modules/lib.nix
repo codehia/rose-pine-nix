@@ -9,9 +9,11 @@ inputs: name:
 let
   cfg = config.rose-pine.${name};
   theme = if cfg.variant == "main" then "rose-pine" else "rose-pine-${cfg.variant}";
+  # An app file may declare its own options under rose-pine.<name>.
+  app = import ./${name}.nix { inherit inputs config lib pkgs; } theme;
 in
 {
-  options.rose-pine.${name} = {
+  options.rose-pine.${name} = lib.mergeAttrs (app.options or { }) {
     enable = lib.mkOption {
       type = lib.types.bool;
       default = config.rose-pine.enable;
@@ -29,7 +31,7 @@ in
   # Not every app's module ships with Home Manager.
   config = lib.optionalAttrs (options.programs ? ${name}) (
     lib.mkIf (cfg.enable && config.programs.${name}.enable) (
-      import ./${name}.nix { inherit inputs config lib pkgs; } theme
+      lib.removeAttrs app [ "options" ]
     )
   );
 }

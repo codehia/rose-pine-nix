@@ -27,11 +27,5 @@ in
       default = "main";
       description = "Rosé Pine variant.";
     };
-    tmux.extraConfig = lib.mkOption {
-      type = lib.types.lines;
-      default = "";
-      example = "set -g @rose_pine_directory on";
-      description = "Settings for the Rosé Pine tmux plugin, set before it loads.";
-    };
   };
 }
