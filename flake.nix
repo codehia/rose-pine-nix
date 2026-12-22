@@ -1,6 +1,10 @@
 {
   description = "Passionately Subtle theme for Nix";
   inputs = {
+    palette = {
+      url = "github:rose-pine/palette";
+      flake = false;
+    };
     fish = {
       url = "github:rose-pine/fish";
       flake = false;

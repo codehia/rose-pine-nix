@@ -176,6 +176,22 @@
         "type": "github"
       }
     },
+    "palette": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1762352815,
+        "narHash": "sha256-r5CG6HQHpq1bR6XR+TgY3MBDjXftQojf1rMTx0cHz5g=",
+        "owner": "rose-pine",
+        "repo": "palette",
+        "rev": "92af52b465ab6e47437aca223c9b8d3009a2023b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "rose-pine",
+        "repo": "palette",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
         "bat": "bat",
@@ -189,6 +205,7 @@
         "ghostty": "ghostty",
         "kitty": "kitty",
         "lazygit": "lazygit",
+        "palette": "palette",
         "tmux": "tmux",
         "yazi": "yazi"
       }
