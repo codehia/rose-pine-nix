@@ -32,7 +32,7 @@
         "type": "github"
       }
     },
-    "claude-code": {
+    "claude-code-themes": {
       "flake": false,
       "locked": {
         "lastModified": 1795798845,
@@ -196,7 +196,7 @@
       "inputs": {
         "bat": "bat",
         "btop": "btop",
-        "claude-code": "claude-code",
+        "claude-code-themes": "claude-code-themes",
         "dank-material-shell": "dank-material-shell",
         "delta": "delta",
         "eza": "eza",

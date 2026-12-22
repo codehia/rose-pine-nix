@@ -45,7 +45,7 @@
       url = "github:rose-pine/yazi";
       flake = false;
     };
-    claude-code = {
+    claude-code-themes = {
       url = "github:bobalki/claude-code-themes";
       flake = false;
     };
